@@ -21,7 +21,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Rongkai Wang (王荣凯)"
+  name             : "Rongkai Wang<br>(王荣凯)"
   avatar           : "images/fig/android-chrome-512x512.png"
   bio              : "Fuzhou University"
   location         : "Fuzhou, China"
