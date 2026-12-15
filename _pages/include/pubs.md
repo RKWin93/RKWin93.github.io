@@ -1,9 +1,11 @@
 <!-- 怎么直接显示出abs？有时间再搞吧 -->
 # 📝 Publications 
-- [Road-Constrained Vehicle Trajectory Recovery from Traffic Video Using Spatio-Temporal Voxel Representation](xxxx), Taihang Dong, Jun Zhang, Ping Chen, **Rongkai Wang**, Yu Fu, Dingyu 
-Yang, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (**KDD 2026**)  <strong><span class='show_paper_citations' data='xxxxxx'></span></strong>
+- [An Efficient Wood Defect Segmentation Method for Seen and Unseen Wood Species Based on Domain Generalization](https://ieeexplore.ieee.org/abstract/document/11643925), Yuhang Zhu, Yulong Zhang, Zhezhuang Xu, Ye Lin, **Rongkai Wang**, Haojie Huang, Yazhou Yuan, IEEE Transactions on Instrumentation and Measurement (**TIM 2026**)  <strong><span class='show_paper_citations' data='l-zF-W0AAAAJ:3fE2CSJIrl8C'></span></strong>
 
-- [Multidimensional Dynamic Profiling and Subgroup Identification of Economically Disadvantaged Students Based on Improved K-Means Clustering](xxx), Wenjing Lin(Undergraduate), Zhezhuang Xu, **Rongkai Wang***, 2026 2nd International Conference on Digital Society and Intelligent Computing (ICDSIC 2026)  <strong><span class='show_paper_citations' data='xxxxxx'></span></strong>
+- [Road-Constrained Vehicle Trajectory Recovery from Traffic Video Using Spatio-Temporal Voxel Representation](https://dl.acm.org/doi/abs/10.1145/3770855.3817633), Taihang Dong, Jun Zhang, Ping Chen, **Rongkai Wang**, Yu Fu, Dingyu 
+Yang, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (**KDD 2026**)  <strong><span class='show_paper_citations' data='l-zF-W0AAAAJ:MXK_kJrjxJIC'></span></strong>
+
+- [Multidimensional Dynamic Profiling and Subgroup Identification of Economically Disadvantaged Students Based on Improved K-Means Clustering](https://dl.acm.org/doi/full/10.1145/3838323.3838337), Wenjing Lin(Undergraduate), Zhezhuang Xu, **Rongkai Wang***, 2026 2nd International Conference on Digital Society and Intelligent Computing (ICDSIC 2026)  <strong><span class='show_paper_citations' data='l-zF-W0AAAAJ:kNdYIx-mwKoC'></span></strong>
 
 - [Two-dimensional cutting strategy for defective wooden boards with parts clustering and two-stage algorithm](https://www.tandfonline.com/doi/full/10.1080/17480272.2025.2598451), Jian Chen, Xiaofen Zhang, Zhezhuang Xu*, Ye Lin, **Rongkai Wang**, Wood Material Science and Engineering (**WMSE 2025**)  <strong><span class='show_paper_citations' data='xxxxxx'></span></strong>
 
